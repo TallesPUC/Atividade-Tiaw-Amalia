@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-
+    
     <!-- Link do golgle fonts -->
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=chevron_right" />
@@ -14,76 +14,187 @@
 </head>
 <body id="tudo">
 
-    <section class="conteine">
-        
-        <!-- Phishing -->
+<!-- 🟣 JANELA DO CARROSSEL -->
+<section class="carousel">
 
+    <!-- 🔵 TRILHO (AQUI VAI A ANIMAÇÃO) -->
+    <div class="track">
+
+        <div class="group">
+        <!-- CARD 1 -->
         <div class="cards">
             <nav>
                 <img class="img1" src="img/envelope.png" alt="">
                 <h3 class="titulo">Phishing</h3>
             </nav>
-            <p class="Texto-card">E-mails ou mensagens falsas que imitam empresas conhecidas para roubar dados pessoais e senhas.</p>
-            <button class="cards-button" onclick="toggleExemplos(this)">Exemplos <span class="seta-botao">▶</span></button>
+            <p class="Texto-card">
+                E-mails ou mensagens falsas que imitam empresas conhecidas para roubar dados pessoais e senhas.
+            </p>
+
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
             <ul class="exemplo-de-list">
                 <li>E-mails de bancos pedindo atualização de dados</li>
                 <li>Links suspeitos para verificar sua conta</li>
-                <li>Mensagens urgentes sobre problemas falsos no Whatsapp</li>         
+                <li>Mensagens urgentes sobre problemas falsos no Whatsapp</li>
             </ul>
+            </div>
         </div>
 
-        <!-- Golpes de PIX -->
-        
+        <!-- CARD 2 -->
         <div class="cards">
             <nav>
                 <img class="img1" src="img/bank (1).png" alt="">
                 <h3 class="titulo">Golpes de PIX</h3>
             </nav>
-            <p class="Texto-card">Transferências instantâneas, QR codes falsos e até clonagem de contas.</p>
-            <button class="cards-button" onclick="toggleExemplos(this)">Exemplos <span class="seta-botao">▶</span></button> 
-             <ul class="exemplo-de-list">
+            <p class="Texto-card">
+                Transferências instantâneas, QR codes falsos e até clonagem de contas.
+            </p>
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
+            <ul class="exemplo-de-list">
                 <li>QR codes falsos em maquininhas de cartão</li>
                 <li>Mensagem no Whatsapp fingindo ser alguém conhecido pedindo dinheiro</li>
-                <li>Falsas promoções exigindo PIX adiantado</li>           
-           </ul>     
+                <li>Falsas promoções exigindo PIX adiantado</li>
+            </ul>
+           </div>
         </div>
 
-        <!-- site clonado -->
+        <!-- CARD 3 -->
         <div class="cards">
             <nav>
-                
                 <img class="img1" src="img/site-alt.png" alt="">
                 <h3 class="titulo">Sites Clonados</h3>
             </nav>
-            <p class="Texto-card">Lojas online falsas que imitam sites conhecidos para roubar dados de cartão e gerar vendas sem entregar produtos</p>
-            <button class="cards-button" onclick="toggleExemplos(this)">Exemplos <span class="seta-botao">▶</span></button>        
-            <ul class="exemplo-de-list">       
+            <p class="Texto-card">
+                Lojas online falsas que imitam sites conhecidos para roubar dados de cartão.
+            </p>
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
+            <ul class="exemplo-de-list">
                 <li>Sites com endereço muito parecido com o original</li>
                 <li>Preços baixos para atrair vítimas</li>
                 <li>Falta de informações de contato ou CNPJ válido</li>
-                <li>Podem ter erros de português e configuração</li>
-           </ul> 
+                <li>Erros de português</li>
+            </ul>
+            </div>
         </div>
 
-        <!-- Golpe por Telefone -->
-
+        <!-- CARD 4 -->
         <div class="cards">
             <nav>
                 <img class="img1" src="img/phone-call.png" alt="">
                 <h3 class="titulo">Golpe por Telefone</h3>
             </nav>
-            <p class="Texto-card">Ligações de falsas de banco ou autoridades solicitando informações confidenciais.</p>
-            <button class="cards-button" onclick="toggleExemplos(this)">Exemplos <span class="seta-botao">▶</span></button>
+            <p class="Texto-card">
+                Ligações falsas de banco ou autoridades solicitando informações confidenciais.
+            </p>
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
             <ul class="exemplo-de-list">
                 <li>Ligações de "gerentes" pedindo senhas</li>
                 <li>Falsos policiais solicitando dados</li>
-                <li>Banco pedindo confirmação de compras não realizadas</li>
+                <li>Banco pedindo confirmação de compras</li>
             </ul>
+            </div>
         </div>
 
-    </section>
+         <div  class="cards">
+            <nav>
+                <img class="img1" src="img/envelope.png" alt="">
+                <h3 class="titulo">Phishing</h3>
+            </nav>
+            <p class="Texto-card">
+                E-mails ou mensagens falsas que imitam empresas conhecidas para roubar dados pessoais e senhas.
+            </p>
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
+            <ul class="exemplo-de-list">
+                <li>E-mails de bancos pedindo atualização de dados</li>
+                <li>Links suspeitos para verificar sua conta</li>
+                <li>Mensagens urgentes sobre problemas falsos no Whatsapp</li>
+            </ul>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="cards">
+            <nav>
+                <img class="img1" src="img/bank (1).png" alt="">
+                <h3 class="titulo">Golpes de PIX</h3>
+            </nav>
+            <p class="Texto-card">
+                Transferências instantâneas, QR codes falsos e até clonagem de contas.
+            </p>
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
+            <ul class="exemplo-de-list">
+                <li>QR codes falsos em maquininhas de cartão</li>
+                <li>Mensagem no Whatsapp fingindo ser alguém conhecido pedindo dinheiro</li>
+                <li>Falsas promoções exigindo PIX adiantado</li>
+            </ul>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="cards">
+            <nav>
+                <img class="img1" src="img/site-alt.png" alt="">
+                <h3 class="titulo">Sites Clonados</h3>
+            </nav>
+            <p class="Texto-card">
+                Lojas online falsas que imitam sites conhecidos para roubar dados de cartão.
+            </p>
+            <div class="area-exemplos">
+            <button class="cards-button">
+                Exemplos <span class="seta-botao">▶</span>
+            </button>
+            <ul class="exemplo-de-list">
+                <li>Sites com endereço muito parecido com o original</li>
+                <li>Preços baixos para atrair vítimas</li>
+                <li>Falta de informações de contato ou CNPJ válido</li>
+                <li>Erros de português</li>
+            </ul>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="cards">
+            <nav>
+                <img class="img1" src="img/phone-call.png" alt="">
+                <h3 class="titulo">Golpe por Telefone</h3>
+            </nav>
+            <p class="Texto-card">
+                Ligações falsas de banco ou autoridades solicitando informações confidenciais.
+            </p>
+            <div class="area-exemplos">
+                <button class="cards-button">
+                    Exemplos <span class="seta-botao">▶</span>
+                </button>
+                <ul class="exemplo-de-list">
+                    <li>Ligações de "gerentes" pedindo senhas</li>
+                    <li>Falsos policiais solicitando dados</li>
+                    <li>Banco pedindo confirmação de compras</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
 
 
-    <script src="JS/JavaScript.js"></script>
+    <script src="js/JavaScript.js"></script>
 </body>
 </html>
