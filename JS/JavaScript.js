@@ -47,3 +47,28 @@ track.addEventListener("animationiteration", () =>{
         })
     })
 
+const cards = document.querySelectorAll('.cards');
+
+const observar = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        const card = entry.target;
+        const lista = card.querySelector('.exemplo-de-list');
+
+        if(entry.isIntersecting){
+
+            lista.classList.add('aberto');
+
+        } else {
+            lista.classList.remove('aberto');
+        }
+    });
+    } ,{
+     threshold: 0.9
+});
+
+ cards.forEach(card => {
+    observar.observe(card);
+ });
+
